@@ -1,0 +1,44 @@
+# Cross Metal Printing
+
+> Cross Metal Printing makes engineered metal 3D printed parts that are hard or impossible to drill, mill or weld: parts with curved internal channels, or several pieces combined into one. Based in Ontario, California, shipping across the US.
+
+We redesign the part for printing, then have it printed, finished and tested. If machining or welding is the better answer, we say so before the customer spends anything. A simple block, plate or turned shaft is usually cheaper to machine; printing pays off when the shape itself does the work.
+
+Parts are made by laser powder bed fusion. Supports are removed, sealing faces are machined, and internal channels are flushed and leak tested. Plan on two to three weeks from approval.
+
+## What we make
+
+- [Robot grippers and end-of-arm tools](https://crossmetalprinting.co/#parts): air and vacuum lines run inside the body, replacing hoses, fittings and brackets
+- [Fluid and air manifolds](https://crossmetalprinting.co/#parts): smooth port-to-port passages instead of straight drilled holes and plugs
+- [Injection mold inserts](https://crossmetalprinting.co/#parts): conformal cooling channels that follow the part surface
+- [Cold plates and heat exchangers](https://crossmetalprinting.co/#parts): winding coolant passages in one sealed piece, with no brazed or bolted lid
+
+## Materials and sizes
+
+- [Metals](https://crossmetalprinting.co/#metals): aluminum AlSi10Mg, stainless 316L, stainless 17-4 PH, titanium Ti-6Al-4V and Inconel 718
+- [Printer and part size](https://crossmetalprinting.co/#printer): up to 3.9 x 3.9 x 3.1 in in one piece on a compact machine; larger parts are quoted on a larger machine
+- [Design guidelines](https://crossmetalprinting.co/#design): minimum walls, holes, clearances, tolerances and overhangs for printable parts
+
+## Quotes
+
+- [Engineered quote](https://crossmetalprinting.co/#quote): describe what the part does and what is wrong with it today; attach drawings, CAD files or photos
+- [Instant price](https://crossmetalprinting.co/#estimate): for simple parts that are already designed, drop in an STL file for an estimate; the price is confirmed after a file check
+- [How it works](https://crossmetalprinting.co/#process): show us the problem, we check that printing pays, we redesign and quote, then print, finish and test
+- [Common questions](https://crossmetalprinting.co/#faq)
+
+## What we don't print
+
+Firearm or suppressor parts, medical implants, flight-critical parts, and anything under ITAR or other export controls.
+
+## Contact
+
+- Phone: (442) 247-1212
+- Email: crossbusiness11@gmail.com
+
+## Optional
+
+- [Cross Controls](https://crosscontrols.co): sister company, control panel design
+- [Cross Haul](https://crosshaul.co): sister company, dump trailer rental and junk removal
+- [Cross RV & Trailer Delivery](https://crossrv.co): sister company, RV and trailer towing
+- [Cross Clean](https://crossclean.co): sister company, couch and upholstery steam cleaning
+- [Cross Rentals](https://crossrentals.co): sister company, 2027 Ram TRX rental
